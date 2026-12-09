@@ -49,3 +49,7 @@ Enter 2 or Paper to choose Paper.
 Enter 3 or Scissors to choose Scissors.
 
 Enter Q to quit the game
+
+- What I learned -
+
+I did learn how some of the bash is kinda similar to python as ti lets you write code directly from line one. 
