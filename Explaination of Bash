@@ -1,0 +1,31 @@
+# Initialize scores to zero.
+# These variables keep track of the game results.
+player_score=0
+computer_score=0
+ties=0
+
+# A while loop allows the player to keep playing, until they decide to quit.
+while true
+do
+    # Display the available choices.
+    echo "Choose your weapon:"
+    echo "1) Rock"
+    echo "2) Paper"
+    echo "3) Scissors"
+    echo "Q) Quit"
+
+# RANDOM generates a random number.
+    # This gives the computer a choice between 1 and 3.
+    computer=$((RANDOM % 3 + 1))
+
+ # Compare the choices to determine the winner.
+    if [[ $choice -eq $computer ]]; then
+
+        # Both players selected the same choice.
+        echo "IT'S A TIE!"
+        ((ties++))
+
+    # Check all three possible winning combinations.
+    elif [[ $choice -eq 1 && $computer -eq 3 ]] ||
+         [[ $choice -eq 2 && $computer -eq 1 ]] ||
+         [[ $choice -eq 3 && $computer -eq 2 ]]; then
